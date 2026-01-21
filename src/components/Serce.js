@@ -29,7 +29,7 @@ const Serce = () => {
           <p>Stan na 03.12.2024</p>
 
           <h2>Zebraliśmy już 2065zł </h2>
-          <h2>Zrobiliśmy już około 7150km </h2>
+          <h2>Zrobiliśmy już około 8650km </h2>
         </Box>
 
         <a
