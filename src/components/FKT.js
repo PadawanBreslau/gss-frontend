@@ -68,6 +68,11 @@ class FKT extends Component {
               />
 
               <InternalListItem
+                avatar={generic}
+                primaryText="Iwona i Adam, 15d"
+                secondaryText="Lipiec, 2025"
+              />
+              <InternalListItem
                 avatar={es}
                 primaryText="Ewelina Solak, 15d, 7h, 13m"
                 secondaryText="Lipiec, 2023"
@@ -108,6 +113,11 @@ class FKT extends Component {
                 avatar={generic}
                 primaryText="Tomasz Wiński, Na raty"
                 secondaryText="Lato/Jesień, 2024"
+              />
+              <InternalListItem
+                avatar={generic}
+                primaryText="Łukasz, Na raty"
+                secondaryText="2024-2025"
               />
             </List>
           </Box>
