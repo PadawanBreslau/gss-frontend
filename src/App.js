@@ -39,10 +39,14 @@ function App() {
   return (
     <Container
       className="App"
+      maxWidth={false}
       sx={(theme) => ({
-        width: "80  %",
+        width: "100%",
+        maxWidth: "1120px",
+        mx: "auto",
+        px: { xs: 1, sm: 2, md: 3 },
         backgroundColor: green[50],
-        pb: 20,
+        pb: { xs: 8, md: 20 },
         [theme.breakpoints.down("md")]: {
           width: "100%",
         },
@@ -110,8 +114,9 @@ function Layout() {
             sx={(theme) => ({
               width: 16,
               height: 16,
-              ml: 10,
-              [theme.breakpoints.down("md")]: { ml: 0.5 },
+              ml: 1,
+              mt: 0.75,
+              [theme.breakpoints.down("md")]: { ml: 0.5, mt: 0.5 },
             })}
             src={fb}
           />

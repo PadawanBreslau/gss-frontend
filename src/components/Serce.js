@@ -1,7 +1,6 @@
 import { Box, ImageList, Typography } from "@mui/material";
 import serce from "../images/serce/serce.jpg";
 import gss2 from "../images/logo-green.svg";
-import wss from "../images/serce/wss.png";
 import szybkie from "../images/serce/szybkie.jpg";
 import ania from "../images/serce/ania.png";
 import visu from "../images/serce/visu.png";
@@ -14,10 +13,20 @@ import GridItem from "./GridItem";
 const Serce = () => {
   return (
     <Box>
-      <Box sx={{ margin: "auto", mb: 10, ml: 20, display: 'flex', justifyContent: 'space-between' }}>
+      <Box
+        sx={{
+          margin: "auto",
+          mb: 6,
+          display: "flex",
+          flexDirection: { xs: "column", md: "row" },
+          justifyContent: "space-between",
+          alignItems: "stretch",
+          gap: 2,
+        }}
+      >
         <Box
           sx={{
-            width: "40%",
+            width: { xs: "100%", md: "40%" },
             margin: "auto",
             mb: 3,
             p: 1,
@@ -37,15 +46,21 @@ const Serce = () => {
           target="_blank"
           rel="noreferrer"
         >
-          <Box component="img" className="serce" src={serce}           sx={{
-            width: "50%",
-            margin: "auto",
-            ml: 1,
-            mt: 2,
-            p: 1,
-            border: 1,
-            borderRadius: 2,
-          }}  />
+          <Box
+            component="img"
+            className="serce"
+            src={serce}
+            sx={{
+              width: { xs: "100%", md: "50%" },
+              maxWidth: "380px",
+              display: "block",
+              margin: "auto",
+              mt: 2,
+              p: 1,
+              border: 1,
+              borderRadius: 2,
+            }}
+          />
         </a>
       </Box>
       <Box sx={{ width: "90%", margin: "auto", mb: 3, mt: 3 }}>
@@ -76,7 +91,7 @@ const Serce = () => {
           textAlign: "left",
           fontSize: "1.2rem",
           width: "100%",
-          ml: 3,
+          px: { xs: 1, md: 3 },
           mb: 5,
         }}
       >

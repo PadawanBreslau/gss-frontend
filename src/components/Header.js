@@ -10,7 +10,11 @@ class Header extends Component {
       <Box
         className="header"
         sx={{
-          height: "1%",
+          display: "flex",
+          flexDirection: "row",
+          alignItems: "flex-start",
+          flexWrap: this.props.isMobile ? "wrap" : "nowrap",
+          pt: 1,
         }}
       >
         <Link to="/">
@@ -19,9 +23,13 @@ class Header extends Component {
         <Box
           className="menu"
           sx={(theme) =>({
+            display: "flex",
+            flexWrap: "wrap",
+            alignItems: "center",
             mt: marginTop,
-            ml: 12,
-            [theme.breakpoints.down("md")]: {ml: 1}
+            ml: 2,
+            rowGap: 0.75,
+            [theme.breakpoints.down("md")]: { ml: 0, mt: 1, width: "100%" },
           })}
         >
           {this.props.children}

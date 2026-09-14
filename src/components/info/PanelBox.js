@@ -1,4 +1,3 @@
-import { NoEncryption } from "@mui/icons-material";
 import { Box, Typography, Link } from "@mui/material";
 import { Link as RouterLink } from "react-router-dom";
 
@@ -25,8 +24,6 @@ const PanelBox = ({ title, image, url }) => {
             mb: -1,
             fontWeight: 800,
             textTransform: "uppercase",
-            fontFamily: '',
-
           }}
         >
           {title}
@@ -36,7 +33,7 @@ const PanelBox = ({ title, image, url }) => {
           className="panel"
           sx={{
             width: "90%",
-            height: "90%",
+            height: "auto",
             mt: 1,
           }}
           src={image}

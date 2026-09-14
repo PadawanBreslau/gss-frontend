@@ -1,5 +1,4 @@
 import React, { Component } from "react";
-import { Person } from "@mui/icons-material";
 import InternalListItem from "./InternalListItem";
 import Breadcrumb from "./info/Breadcrumb";
 import { Box, Typography, List } from "@mui/material";
@@ -25,7 +24,7 @@ class FKT extends Component {
       <>
         <Breadcrumb parent="Trasa" parentUrl="/trail" name="Rekordy trasy" />
 
-        <Box sx={{ display: "flex", flexDirection: "row", flexWrap: "wrap" }}>
+        <Box sx={{ display: "flex", flexDirection: "row", flexWrap: "wrap", gap: 2 }}>
           <Box
             sx={(theme) => ({
               width: "45%",
@@ -34,7 +33,6 @@ class FKT extends Component {
               textAlign: "center",
               [theme.breakpoints.down("md")]: {
                 width: "100%",
-                height: "420px",
               },
             })}
           >
@@ -129,7 +127,6 @@ class FKT extends Component {
               textAlign: "center",
               [theme.breakpoints.down("md")]: {
                 width: "100%",
-                height: "420px",
               },
             })}
           >

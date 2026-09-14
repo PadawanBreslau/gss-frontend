@@ -1,5 +1,4 @@
 import Breadcrumb from "./Breadcrumb";
-import InfoSection from "./InfoSection";
 import InfoTemplate from "./InfoTemplate";
 
 const Nature = () => {
@@ -9,8 +8,8 @@ const Nature = () => {
       <InfoTemplate>
         Sekcja powstanie w przyszłości, nie od razu Rzym spalono. :)
       </InfoTemplate>
-      </>
-  )
-}
+   </>
+ );
+};
 
 export default Nature;
