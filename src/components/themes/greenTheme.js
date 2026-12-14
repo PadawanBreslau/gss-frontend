@@ -1,28 +1,36 @@
 import { createTheme } from "@mui/material";
-import { green, orange, teal } from "@mui/material/colors";
+
+const softCream = "#F5F5F0";
+const warmSand = "#E6D8C3";
+const mutedSage = "#7F8C6A";
+const darkSage = "#59634A";
 
 const greenTheme = createTheme({
   palette: {
     primary: {
-      main: green[500],
-      mid: green[250],
-      lighter: green[50],
-      darker: green[800],
+      main: mutedSage,
+      mid: mutedSage,
+      lighter: "#FFFFFF",
+      darker: darkSage,
     },
     darker: {
-      main: green[500],
+      main: darkSage,
     },
     secondary: {
-      darker: orange[700],
-      main: orange[300],
-      lighter: orange[50],
+      darker: darkSage,
+      main: warmSand,
+      lighter: softCream,
     },
     teal: {
-        main: teal[500],
-        lighter: teal[300],
-        light: teal[200],
-        darker: teal[700]
-    }
+      main: mutedSage,
+      lighter: softCream,
+      light: warmSand,
+      darker: darkSage,
+    },
+    background: {
+      default: softCream,
+      paper: "#FFFFFF",
+    },
   },
   typography: {
     fontSize: 12,

@@ -1,6 +1,5 @@
 import { Routes, Route, Outlet } from "react-router-dom";
 import { Container, ThemeProvider, useMediaQuery, Box } from "@mui/material";
-import { green } from "@mui/material/colors";
 import Header from "./components/Header";
 import HomePage from "./components/HomePage";
 import GSSRoute from "./components/GSSRoute";
@@ -45,7 +44,7 @@ function App() {
         maxWidth: "1120px",
         mx: "auto",
         px: { xs: 1, sm: 2, md: 3 },
-        backgroundColor: green[50],
+        backgroundColor: "#F5F5F0",
         pb: { xs: 8, md: 20 },
         [theme.breakpoints.down("md")]: {
           width: "100%",
