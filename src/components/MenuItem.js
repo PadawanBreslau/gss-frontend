@@ -8,7 +8,7 @@ const MenuItem = ({ url, label }) => {
       component={RouterLink}
       to={url}
       sx={{
-        mr: 1,
+        mr: { xs: 2, md: 1 },
         mb: { xs: 0.5, md: 0 },
         p: 0.75,
         minWidth: "fit-content",

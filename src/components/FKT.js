@@ -39,25 +39,41 @@ class FKT extends Component {
             <Typography variant="h2">Bardo - Świeradów</Typography>
             <List sx={{ width: "100%", bgcolor: "secondary.lighter" }}>
               <InternalListItem
-                avatar={mcp}
-                primaryText="Michał Piotrowski, 9d 5h 47m"
-                secondaryText="Wrzesień, 2023"
+                avatar={dc}
+                primaryText="Dominik Chełstowski, 20d 3h 30m"
+                url='https://mygss20.blogspot.com/'
+                secondaryText="Czerwic/Lipiec, 2023"
               />
               <InternalListItem
-                avatar={pw}
-                primaryText="Piotr Witaszewski, 9d, 11h, 58m"
-                secondaryText="Czerwiec, 2023"
+                avatar={zp}
+                primaryText="Marcin Makaruk, 19d 15h"
+                secondaryText="Czerwic/Lipiec, 2023"
               />
               <InternalListItem
-                avatar={mp}
-                primaryText="Michał Pustelnik, 10d 23h 17m"
-                secondaryText="Sierpień, 2023"
+                avatar={wloczykij}
+                primaryText="Marcin Drozdowski, 19d 10h"
+                secondaryText="Maj, 2022"
+              />
+              <InternalListItem
+                avatar={ms}
+                primaryText="Mateusz Stawarz, 18d 9h 45m"
+                url='https://zieloniwpodrozy.pl/obryw-bardzki-klodzka-gora-zloty-stok-gss-2-0-dzien-1/'
+                secondaryText="Wrzesień, 2021. Pierwszy zdobywca trasy"
+              />
+              <InternalListItem
+                avatar={pp}
+                primaryText="Piotr Piasecki, 17d, 10h"
+                secondaryText="Czerwiec, 2022"
+              />
+              <InternalListItem
+                avatar={es}
+                primaryText="Ewelina Solak, 15d, 7h, 13m"
+                secondaryText="Lipiec, 2023"
               />
               <InternalListItem
                 avatar={generic}
-                url={'https://www.facebook.com/events/391836073516114'}
-                primaryText="Piotr Stańczak, Jarosław Broniszewski, 12d ?h ?m"
-                secondaryText="Wiosna, 2024"
+                primaryText="Iwona i Adam, 15d"
+                secondaryText="Lipiec, 2025"
               />
               <InternalListItem
                 avatar={generic}
@@ -68,43 +84,26 @@ class FKT extends Component {
                 avatar={generic}
                 primaryText="Tomasz Kulik, 14d 6h 50m"
               />
-
               <InternalListItem
                 avatar={generic}
-                primaryText="Iwona i Adam, 15d"
-                secondaryText="Lipiec, 2025"
+                url={'https://www.facebook.com/events/391836073516114'}
+                primaryText="Piotr Stańczak, Jarosław Broniszewski, 12d ?h ?m"
+                secondaryText="Wiosna, 2024"
               />
               <InternalListItem
-                avatar={es}
-                primaryText="Ewelina Solak, 15d, 7h, 13m"
-                secondaryText="Lipiec, 2023"
+                avatar={mp}
+                primaryText="Michał Pustelnik, 10d 23h 17m"
+                secondaryText="Sierpień, 2023"
               />
               <InternalListItem
-                avatar={pp}
-                primaryText="Piotr Piasecki, 17d, 10h"
-                secondaryText="Czerwiec, 2022"
+                avatar={pw}
+                primaryText="Piotr Witaszewski, 9d, 11h, 58m"
+                secondaryText="Czerwiec, 2023"
               />
               <InternalListItem
-                avatar={ms}
-                primaryText="Mateusz Stawarz, 18d 9h 45m"
-                url='https://zieloniwpodrozy.pl/obryw-bardzki-klodzka-gora-zloty-stok-gss-2-0-dzien-1/'
-                secondaryText="Wrzesień, 2021. Pierwszy zdobywca trasy"
-              />
-              <InternalListItem
-                avatar={wloczykij}
-                primaryText="Marcin Drozdowski, 19d 10h"
-                secondaryText="Maj, 2022"
-              />
-              <InternalListItem
-                avatar={zp}
-                primaryText="Marcin Makaruk, 19d 15h"
-                secondaryText="Czerwic/Lipiec, 2023"
-              />
-              <InternalListItem
-                avatar={dc}
-                primaryText="Dominik Chełstowski, 20d 3h 30m"
-                url='https://mygss20.blogspot.com/'
-                secondaryText="Czerwic/Lipiec, 2023"
+                avatar={mcp}
+                primaryText="Michał Piotrowski, 9d 5h 47m"
+                secondaryText="Wrzesień, 2023"
               />
               <InternalListItem
                 avatar={ac}
@@ -113,13 +112,13 @@ class FKT extends Component {
               />
               <InternalListItem
                 avatar={generic}
-                primaryText="Tomasz Wiński, Na raty"
-                secondaryText="Lato/Jesień, 2024"
+                primaryText="Łukasz, Na raty"
+                secondaryText="2024-2025"
               />
               <InternalListItem
                 avatar={generic}
-                primaryText="Łukasz, Na raty"
-                secondaryText="2024-2025"
+                primaryText="Tomasz Wiński, Na raty"
+                secondaryText="Lato/Jesień, 2024"
               />
             </List>
           </Box>
@@ -137,17 +136,6 @@ class FKT extends Component {
             <Typography variant="h2">Świeradów-Bardo</Typography>
             <List sx={{ width: "100%", bgcolor: "secondary.main" }}>
               <InternalListItem
-                avatar={generic}
-                primaryText="Sebastian Stawinoga, 14d 12h 51m"
-                secondaryText="Sierpień, 2024"
-              />
-
-              <InternalListItem
-                avatar={ls}
-                primaryText="Łukasz Sowada, 15d 8h 53m"
-                secondaryText="Wrzesień, 2023."
-              />
-              <InternalListItem
                 avatar={bb}
                 primaryText="Bartek Brzeszkiewicz, 20d 4h 48m"
                 secondaryText="Sierpień, 2023."
@@ -155,6 +143,16 @@ class FKT extends Component {
               <InternalListItem
                 avatar={generic}
                 primaryText="Bartek Jaworski, Leszek Bajdowski, 17d 2h 30m"
+              />
+              <InternalListItem
+                avatar={ls}
+                primaryText="Łukasz Sowada, 15d 8h 53m"
+                secondaryText="Wrzesień, 2023."
+              />
+              <InternalListItem
+                avatar={generic}
+                primaryText="Sebastian Stawinoga, 14d 12h 51m"
+                secondaryText="Sierpień, 2024"
               />
             </List>
           </Box>

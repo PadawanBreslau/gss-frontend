@@ -28,7 +28,7 @@ class Header extends Component {
             alignItems: "center",
             mt: marginTop,
             ml: 2,
-            rowGap: 0.75,
+            rowGap: { xs: 1.5, md: 0.75 },
             [theme.breakpoints.down("md")]: { ml: 0, mt: 1, width: "100%" },
           })}
         >
