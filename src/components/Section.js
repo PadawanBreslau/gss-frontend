@@ -16,8 +16,11 @@ const Section = ({ data }) => {
     <Box
       sx={(theme) =>({
         display: "flex",
-        direction: "row",
+        flexDirection: "row",
+        flexWrap: "wrap",
+        rowGap: 1,
         justifyContent: "space-between",
+        alignItems: "center",
         mb: 1,
         p: 1,
         pl: 3,
@@ -39,55 +42,58 @@ const Section = ({ data }) => {
       <Box
         className="statistics"
         sx={(theme) => ({
-          width: "40%",
+          width: "42%",
           display: "flex",
-          direction: "row",
-          [theme.breakpoints.down("md")]: { width: "50%" },
+          flexDirection: "row",
+          flexWrap: "wrap",
+          justifyContent: "space-between",
+          [theme.breakpoints.down("md")]: { width: "100%", mt: 0.5 },
         })}
       >
         <Box
-          sx={(theme) => ({
-            width: "23%",
-          })}
+          sx={{
+            width: { xs: "48%", md: "23%" },
+          }}
         >
           <ArrowUpward sx={{ verticalAlign: "middle" }} />
-          <Typography variant="p1" color="primary.lighter">
+          <Typography variant="body2" color="primary.lighter">
             {data.ascent}m
           </Typography>
         </Box>
         <Box
           sx={{
-            width: "23%",
+            width: { xs: "48%", md: "23%" },
           }}
         >
           <ArrowDownward sx={{ verticalAlign: "middle" }} />
-          <Typography variant="p1" color="primary.lighter">
+          <Typography variant="body2" color="primary.lighter">
             {data.descent}m
           </Typography>
         </Box>
         <Box
           sx={{
-            width: "23%",
+            width: { xs: "48%", md: "23%" },
           }}
         >
           <Straighten sx={{ verticalAlign: "middle", mr: 0.5 }} />
-          <Typography variant="p1" color="primary.lighter">
+          <Typography variant="body2" color="primary.lighter">
             {data.length}km
           </Typography>
         </Box>
         <Box
           sx={{
-            width: "23%",
+            width: { xs: "48%", md: "23%" },
           }}
         >
           <Functions sx={{ verticalAlign: "middle" }} />
-          <Typography variant="p1" color="primary.lighter">
+          <Typography variant="body2" color="primary.lighter">
             {data.total_length}km
           </Typography>
         </Box>
         <Box
           sx={{
-            width: "8%",
+            width: { xs: "100%", md: "8%" },
+            textAlign: { xs: "right", md: "left" },
           }}
         >
           <a href={mtUrl} target="_blank" rel="noreferrer">

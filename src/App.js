@@ -1,6 +1,5 @@
 import { Routes, Route, Outlet } from "react-router-dom";
 import { Container, ThemeProvider, useMediaQuery, Box } from "@mui/material";
-import { green } from "@mui/material/colors";
 import Header from "./components/Header";
 import HomePage from "./components/HomePage";
 import GSSRoute from "./components/GSSRoute";
@@ -39,10 +38,14 @@ function App() {
   return (
     <Container
       className="App"
+      maxWidth={false}
       sx={(theme) => ({
-        width: "80  %",
-        backgroundColor: green[50],
-        pb: 20,
+        width: "100%",
+        maxWidth: "1120px",
+        mx: "auto",
+        px: { xs: 1, sm: 2, md: 3 },
+        backgroundColor: "#F5F5F0",
+        pb: { xs: 8, md: 20 },
         [theme.breakpoints.down("md")]: {
           width: "100%",
         },
@@ -110,8 +113,9 @@ function Layout() {
             sx={(theme) => ({
               width: 16,
               height: 16,
-              ml: 10,
-              [theme.breakpoints.down("md")]: { ml: 0.5 },
+              ml: 1,
+              mt: 0.75,
+              [theme.breakpoints.down("md")]: { ml: 0.5, mt: 0.5 },
             })}
             src={fb}
           />

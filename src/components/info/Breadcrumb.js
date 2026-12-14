@@ -3,17 +3,21 @@ import { Link as RouterLink } from "react-router-dom";
 
 
 const Breadcrumb = ({ parent, parentUrl, name }) => {
+  const baseCrumbSx = {
+    fontSize: "typography.fontSize",
+    color: "primary.dark",
+    fontWeight: 500,
+    textTransform: "uppercase",
+    textDecoration: "none",
+  };
+
   return (
-    <Box sx={{ maxHeight: "1rem", mb: 2, ml: 1 }}>
+    <Box sx={{ mb: 2, ml: 1, display: "flex", flexWrap: "wrap", gap: 0.5 }}>
       <Link
        component={RouterLink}
         to="/info"
         sx={(theme) => ({
-          fontSize: "typography.fontSize",
-          fontColor: "primary.dark",
-          fontWeight: 500,
-          textTransform: "uppercase",
-          textDecoration: "none",
+          ...baseCrumbSx,
           [theme.breakpoints.down("md")]: {
             fontSize: ".7rem",
           },
@@ -26,11 +30,7 @@ const Breadcrumb = ({ parent, parentUrl, name }) => {
           component={RouterLink}
           to={parentUrl}
           sx={(theme) => ({
-            fontSize: "1rem",
-            fontColor: "primary.dark",
-            fontWeight: 500,
-            textTransform: "uppercase",
-            textDecoration: "none",
+            ...baseCrumbSx,
             [theme.breakpoints.down("md")]: {
               fontSize: ".7rem",
             },
@@ -40,15 +40,10 @@ const Breadcrumb = ({ parent, parentUrl, name }) => {
           {parent} /
         </Link>
       )}
-      <Link
-       component={RouterLink}
-        to="#"
+      <Typography
+        component="span"
         sx={(theme) => ({
-          fontSize: "typography.fontSize",
-          fontColor: "primary.dark",
-          fontWeight: 500,
-          textTransform: "uppercase",
-          textDecoration: "none",
+          ...baseCrumbSx,
             [theme.breakpoints.down("md")]: {
               fontSize: ".7rem",
             },
@@ -56,7 +51,7 @@ const Breadcrumb = ({ parent, parentUrl, name }) => {
       >
         {" "}
         {name}
-      </Link>
+      </Typography>
     </Box>
   );
 };

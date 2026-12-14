@@ -1,4 +1,4 @@
-import { Box, Typography, Link } from "@mui/material";
+import { Box, Link } from "@mui/material";
 import moi from "../images/moi.jpg";
 
 const Contact = () => {
@@ -7,9 +7,10 @@ const Contact = () => {
       <Box
         sx={{
           textAlign: "left",
-          fontSize: "1.2rem",
-          width: "80%",
-          ml: 3,
+          fontSize: "1.1rem",
+          width: { xs: "100%", md: "80%" },
+          px: { xs: 1, md: 0 },
+          mx: "auto",
           mb: 5,
         }}
       >
@@ -25,8 +26,13 @@ const Contact = () => {
         <p>W razie jakichkolwiek pytań jestem otwarty na pytania i sugestie.</p>
       </Box>
 
-      <Box component="img" className="moi" src={moi} sx={{width: '70%'}}/>
-      <Box>
+      <Box
+        component="img"
+        className="moi"
+        src={moi}
+        sx={{ width: { xs: "100%", sm: "70%" }, display: "block", mx: "auto" }}
+      />
+      <Box sx={{ px: { xs: 1, md: 0 } }}>
         <p>
           FB: <Link href="https://www.facebook.com/gssreloaded">GSS 2.0</Link>
         </p>

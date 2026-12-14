@@ -14,6 +14,18 @@ import Map from "../images/przebieg.png";
 
 class HomePage extends Component {
   render() {
+    const actionButtonSx = {
+      mr: 1,
+      mb: 1,
+      flex: { xs: "1 1 100%", sm: "0 1 auto" },
+      textTransform: "none",
+    };
+
+    const actionLinkSx = {
+      textDecoration: "none",
+      color: "primary.lighter",
+    };
+
     return (
       <Box className="home">
         <Box
@@ -32,48 +44,56 @@ class HomePage extends Component {
             component="img"
             src={photo}
             sx={{
-              width: "90%",
-              height: "90%",
+              width: "100%",
+              maxWidth: "1050px",
+              height: "auto",
+              display: "block",
+              mx: "auto",
             }}
           />
         </Box>
-        <Button variant="contained" sx={{ mr: 1, mb: 2 }}>
+        <Box sx={{ display: "flex", flexWrap: "wrap", mb: 2 }}>
+        <Button variant="contained" sx={actionButtonSx}>
           <Link
             href="/gss20-full-official-2023.gpx"
             target="_blank"
             rel="noreferrer"
             download
+            sx={actionLinkSx}
           >
             <Typography variant="h5" color="primary.lighter">
-              GPX trasy: Start w Bardzie
+              GPX trasy: Start w Bardzie
             </Typography>
           </Link>
         </Button>
 
-        <Button variant="contained" sx={{ mr: 1, mb: 2 }}>
+        <Button variant="contained" sx={actionButtonSx}>
           <Link
-            href="/gss20-full-official-2023-reversed.gpx"
+            href="/gss20-full-official-2023-reverse.gpx"
             target="_blank"
             rel="noreferrer"
             download
+            sx={actionLinkSx}
           >
             <Typography variant="h5" color="primary.lighter">
-              GPX trasy: start w Czerniawie
+              GPX trasy: start w Czerniawie
             </Typography>
           </Link>
         </Button>
 
-        <Button variant="contained" sx={{ mr: 1, mb: 2 }}>
+        <Button variant="contained" sx={actionButtonSx}>
           <Link
             href="https://poltrax.live/gss2"
             target="_blank"
             rel="noreferrer"
+            sx={actionLinkSx}
           >
             <Typography variant="h5" color="primary.lighter">
               Interaktywna mapa trasy
             </Typography>
           </Link>
         </Button>
+        </Box>
 
         <Box>
           <List sx={{ width: "100%", bgcolor: "secondary.lighter" }}>
@@ -115,8 +135,11 @@ class HomePage extends Component {
           component="img"
           src={Map}
           sx={{
-            width: "90%",
-            height: "90%",
+            width: "100%",
+            maxWidth: "1050px",
+            height: "auto",
+            display: "block",
+            mx: "auto",
           }}
         />
       </Box>

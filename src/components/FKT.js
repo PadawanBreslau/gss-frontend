@@ -1,5 +1,4 @@
 import React, { Component } from "react";
-import { Person } from "@mui/icons-material";
 import InternalListItem from "./InternalListItem";
 import Breadcrumb from "./info/Breadcrumb";
 import { Box, Typography, List } from "@mui/material";
@@ -25,7 +24,7 @@ class FKT extends Component {
       <>
         <Breadcrumb parent="Trasa" parentUrl="/trail" name="Rekordy trasy" />
 
-        <Box sx={{ display: "flex", flexDirection: "row", flexWrap: "wrap" }}>
+        <Box sx={{ display: "flex", flexDirection: "row", flexWrap: "wrap", gap: 2 }}>
           <Box
             sx={(theme) => ({
               width: "45%",
@@ -34,7 +33,6 @@ class FKT extends Component {
               textAlign: "center",
               [theme.breakpoints.down("md")]: {
                 width: "100%",
-                height: "420px",
               },
             })}
           >
@@ -63,10 +61,13 @@ class FKT extends Component {
               />
               <InternalListItem
                 avatar={generic}
+                primaryText="Tomasz Kulik, 14d 6h 50m"
+              />
+              <InternalListItem
+                avatar={generic}
                 primaryText="Martyna Piszczek, 14d 12h 47m"
                 secondaryText="Sierpień, 2024"
               />
-
               <InternalListItem
                 avatar={generic}
                 primaryText="Iwona i Adam, 15d"
@@ -76,6 +77,10 @@ class FKT extends Component {
                 avatar={es}
                 primaryText="Ewelina Solak, 15d, 7h, 13m"
                 secondaryText="Lipiec, 2023"
+              />
+              <InternalListItem
+                avatar={generic}
+                primaryText="Bartek Jaworski, Leszek Bajdowski, 17d 2h 30m"
               />
               <InternalListItem
                 avatar={pp}
@@ -111,13 +116,13 @@ class FKT extends Component {
               />
               <InternalListItem
                 avatar={generic}
-                primaryText="Tomasz Wiński, Na raty"
-                secondaryText="Lato/Jesień, 2024"
+                primaryText="Łukasz, Na raty"
+                secondaryText="2024-2025"
               />
               <InternalListItem
                 avatar={generic}
-                primaryText="Łukasz, Na raty"
-                secondaryText="2024-2025"
+                primaryText="Tomasz Wiński, Na raty"
+                secondaryText="Lato/Jesień, 2024"
               />
             </List>
           </Box>
@@ -129,7 +134,6 @@ class FKT extends Component {
               textAlign: "center",
               [theme.breakpoints.down("md")]: {
                 width: "100%",
-                height: "420px",
               },
             })}
           >
@@ -140,7 +144,6 @@ class FKT extends Component {
                 primaryText="Sebastian Stawinoga, 14d 12h 51m"
                 secondaryText="Sierpień, 2024"
               />
-
               <InternalListItem
                 avatar={ls}
                 primaryText="Łukasz Sowada, 15d 8h 53m"

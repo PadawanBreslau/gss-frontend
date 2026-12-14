@@ -13,7 +13,6 @@ const Supplies = () => {
   const [shopsVisible, setShopsVisible] = useState(false);
   const [foodVisible, setFoodVisible] = useState(false);
   const [pharmacyVisible, setPharmacyVisible] = useState(false);
-  const [postOfficesVisible, setPostOfficesVisible] = useState(false);
 
   return (
     <>
@@ -55,16 +54,22 @@ const Supplies = () => {
       <Typography variant="h3">
         Sklepy w opracowaniu Michała Pustelnika
       </Typography>
-      <div>
-        <iframe src={sklepy} width="98%" height="800px" />
-      </div>
+      <Box
+        component="iframe"
+        title="Sklepy - opracowanie Michała Pustelnika"
+        src={sklepy}
+        sx={{ width: "98%", height: { xs: 500, md: 800 }, border: 0 }}
+      />
 
       <Typography variant="h3">
         Skąd brać wodę w opracowaniu Michała Pustelnika
       </Typography>
-      <div>
-        <iframe src={woda} width="98%" height="800px" />
-      </div>
+      <Box
+        component="iframe"
+        title="Woda - opracowanie Michała Pustelnika"
+        src={woda}
+        sx={{ width: "98%", height: { xs: 500, md: 800 }, border: 0 }}
+      />
     </>
   );
 };
